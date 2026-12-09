@@ -61,7 +61,7 @@
       "website": "https://www.tetonmountainruns.com/",
       "race_date": "07-10",
       "race_date_end": "07-11",
-      "registration_date": null,
+      "registration_date": "12-01",
       "registration_type": "direct",
       "distances": [
         "50K",
@@ -103,8 +103,8 @@
       "name": "McKenzie River Trail Run",
       "category": "ultra",
       "website": "https://mrtr.org/",
-      "race_date": "06-13",
-      "race_date_end": "06-13",
+      "race_date": "06-12",
+      "race_date_end": "06-12",
       "registration_date": "01-01",
       "registration_type": "direct",
       "distances": [
@@ -123,8 +123,8 @@
       "name": "Kettle Moraine",
       "category": "ultra",
       "website": "https://kettlemoraine100.com/",
-      "race_date": "06-13",
-      "race_date_end": "06-13",
+      "race_date": "06-12",
+      "race_date_end": "06-12",
       "registration_date": "12-01",
       "registration_type": "lottery",
       "distances": [
@@ -146,8 +146,8 @@
       "name": "Speedgoat 50K",
       "category": "ultra",
       "website": "https://speedgoat.utmb.world/",
-      "race_date": "07-23",
-      "race_date_end": "07-25",
+      "race_date": "07-22",
+      "race_date_end": "07-24",
       "registration_date": null,
       "registration_type": "direct",
       "distances": [
@@ -192,9 +192,9 @@
       "name": "Wy'east Wonder",
       "category": "ultra",
       "website": "https://gobeyondracing.com/races/wyeast-wonder/",
-      "race_date": "06-27",
-      "race_date_end": "06-27",
-      "registration_date": "12-01",
+      "race_date": "06-19",
+      "race_date_end": "06-19",
+      "registration_date": "12-15",
       "registration_type": "direct",
       "distances": [
         "50 mile",
@@ -214,8 +214,8 @@
       "name": "Catamount Ultra",
       "category": "ultra",
       "website": "https://www.ironwoodadventureworks.com/catamount-ultra",
-      "race_date": "06-20",
-      "race_date_end": "06-20",
+      "race_date": "06-26",
+      "race_date_end": "06-26",
       "registration_date": null,
       "registration_type": "direct",
       "distances": [
@@ -283,8 +283,8 @@
       "name": "Charlotte Marathon",
       "category": "marathon",
       "website": "https://thecharlottemarathon.com/",
-      "race_date": "11-14",
-      "race_date_end": "11-14",
+      "race_date": "11-13",
+      "race_date_end": "11-13",
       "registration_date": "01-12",
       "registration_type": "direct",
       "distances": [
@@ -305,8 +305,8 @@
       "name": "Twin Cities Marathon",
       "category": "marathon",
       "website": "https://www.tcmevents.org/",
-      "race_date": "10-03",
-      "race_date_end": "10-04",
+      "race_date": "10-15",
+      "race_date_end": "10-17",
       "registration_date": "03-03",
       "registration_type": "direct",
       "distances": [
@@ -329,8 +329,8 @@
       "name": "Detroit Free Press Marathon",
       "category": "marathon",
       "website": "https://www.freepmarathon.com/",
-      "race_date": "10-17",
-      "race_date_end": "10-18",
+      "race_date": "10-15",
+      "race_date_end": "10-17",
       "registration_date": "01-01",
       "registration_type": "direct",
       "distances": [
@@ -350,8 +350,8 @@
       "name": "Philadelphia Marathon",
       "category": "marathon",
       "website": "https://www.philadelphiamarathon.com/",
-      "race_date": "11-21",
-      "race_date_end": "11-22",
+      "race_date": "11-19",
+      "race_date_end": "11-21",
       "registration_date": "01-20",
       "registration_type": "direct",
       "distances": [
@@ -372,9 +372,9 @@
       "name": "Berlin Marathon",
       "category": "marathon",
       "website": "https://www.bmw-berlin-marathon.com/",
-      "race_date": "09-27",
-      "race_date_end": "09-27",
-      "registration_date": "09-25",
+      "race_date": "09-26",
+      "race_date_end": "09-26",
+      "registration_date": "10-01",
       "registration_type": "lottery",
       "distances": [
         "Marathon"
@@ -392,9 +392,9 @@
       "name": "Chicago Marathon",
       "category": "marathon",
       "website": "https://www.chicagomarathon.com/",
-      "race_date": "10-11",
-      "race_date_end": "10-11",
-      "registration_date": "10-21",
+      "race_date": "10-10",
+      "race_date_end": "10-10",
+      "registration_date": "10-08",
       "registration_type": "lottery",
       "distances": [
         "Marathon"
@@ -412,9 +412,9 @@
       "name": "Marine Corps Marathon",
       "category": "marathon",
       "website": "https://www.marinemarathon.com/",
-      "race_date": "10-25",
-      "race_date_end": "10-25",
-      "registration_date": "04-06",
+      "race_date": "10-31",
+      "race_date_end": "10-31",
+      "registration_date": "04-05",
       "registration_type": "direct",
       "distances": [
         "Marathon"
@@ -432,8 +432,8 @@
       "name": "Indianapolis Monumental Marathon",
       "category": "marathon",
       "website": "https://www.monumentalmarathon.com/",
-      "race_date": "11-07",
-      "race_date_end": "11-07",
+      "race_date": "11-06",
+      "race_date_end": "11-06",
       "registration_date": "01-01",
       "registration_type": "direct",
       "distances": [
@@ -454,8 +454,8 @@
       "name": "Wineglass Marathon",
       "category": "marathon",
       "website": "https://www.wineglassmarathon.com/",
-      "race_date": "10-03",
-      "race_date_end": "10-04",
+      "race_date": "10-02",
+      "race_date_end": "10-03",
       "registration_date": "12-01",
       "registration_type": "direct",
       "distances": [
@@ -497,7 +497,7 @@
       "category": "marathon",
       "website": "https://www.londonmarathonevents.co.uk/london-marathon",
       "race_date": "04-24",
-      "race_date_end": "04-24",
+      "race_date_end": "04-25",
       "registration_date": "04-25",
       "registration_type": "lottery",
       "distances": [
@@ -536,9 +536,9 @@
       "name": "Sydney Marathon",
       "category": "marathon",
       "website": "https://www.tcssydneymarathon.com/",
-      "race_date": "08-30",
-      "race_date_end": "08-30",
-      "registration_date": "09-24",
+      "race_date": "08-29",
+      "race_date_end": "08-29",
+      "registration_date": "09-29",
       "registration_type": "lottery",
       "distances": [
         "Marathon"
@@ -556,9 +556,9 @@
       "name": "Cherry Blossom 10 Mile / 5K",
       "category": "other",
       "website": "https://www.cherryblossom.org/",
-      "race_date": "04-04",
+      "race_date": "04-03",
       "race_date_end": "04-04",
-      "registration_date": "01-15",
+      "registration_date": "12-14",
       "registration_type": "lottery",
       "distances": [
         "10 mile",
@@ -658,8 +658,8 @@
       "name": "Route 66 Marathon",
       "category": "marathon",
       "website": "https://route66marathon.com/",
-      "race_date": "11-21",
-      "race_date_end": "11-22",
+      "race_date": "11-20",
+      "race_date_end": "11-21",
       "registration_date": "11-24",
       "registration_type": "direct",
       "distances": [
@@ -702,8 +702,8 @@
       "name": "Mount Washington Road Race",
       "category": "other",
       "website": "https://mt-washington.com/mount-washington-road-race/",
-      "race_date": "06-27",
-      "race_date_end": "06-27",
+      "race_date": "06-26",
+      "race_date_end": "06-26",
       "registration_date": "02-09",
       "registration_type": "lottery",
       "distances": [
@@ -762,8 +762,8 @@
       "name": "Leadville Trail 100",
       "category": "ultra",
       "website": "https://www.leadvilleraceseries.com/run/leadvilletrail100run/",
-      "race_date": "08-22",
-      "race_date_end": "08-22",
+      "race_date": "08-21",
+      "race_date_end": "08-21",
       "registration_date": "12-01",
       "registration_type": "lottery",
       "distances": [
@@ -782,9 +782,9 @@
       "name": "Leadville Trail Marathon & Heavy Half",
       "category": "ultra",
       "website": "https://www.leadvilleraceseries.com/run/trailmarathonheavyhalf/",
-      "race_date": "06-27",
-      "race_date_end": "06-27",
-      "registration_date": "01-09",
+      "race_date": "06-26",
+      "race_date_end": "06-26",
+      "registration_date": "01-07",
       "registration_type": "direct",
       "distances": [
         "Marathon (26.4 mi)",
@@ -804,9 +804,9 @@
       "name": "Silver Rush 50 Run",
       "category": "ultra",
       "website": "https://www.leadvilleraceseries.com/run/silverrush50run/",
-      "race_date": "07-11",
-      "race_date_end": "07-11",
-      "registration_date": "01-09",
+      "race_date": "07-10",
+      "race_date_end": "07-10",
+      "registration_date": "01-07",
       "registration_type": "direct",
       "distances": [
         "50 mile"
@@ -824,9 +824,9 @@
       "name": "Leadville 10K Run",
       "category": "other",
       "website": "https://www.leadvilleraceseries.com/run/leadville10krun/",
-      "race_date": "08-16",
-      "race_date_end": "08-16",
-      "registration_date": "01-19",
+      "race_date": "08-15",
+      "race_date_end": "08-15",
+      "registration_date": "01-07",
       "registration_type": "direct",
       "distances": [
         "10K"
@@ -866,8 +866,8 @@
       "name": "Hamptons Marathon",
       "category": "marathon",
       "website": "https://hamptonsmarathon.com/",
-      "race_date": "09-26",
-      "race_date_end": "09-26",
+      "race_date": "09-25",
+      "race_date_end": "09-25",
       "registration_date": null,
       "registration_type": "direct",
       "distances": [
@@ -1013,8 +1013,8 @@
       "name": "Jersey City Marathon",
       "category": "marathon",
       "website": "https://jerseycitymarathon.com/",
-      "race_date": "04-19",
-      "race_date_end": "04-19",
+      "race_date": "04-18",
+      "race_date_end": "04-18",
       "registration_date": "07-31",
       "registration_type": "direct",
       "distances": [
@@ -1035,8 +1035,8 @@
       "name": "Bayshore Marathon",
       "category": "marathon",
       "website": "https://www.bayshoremarathon.org/",
-      "race_date": "05-24",
-      "race_date_end": "05-24",
+      "race_date": "05-29",
+      "race_date_end": "05-29",
       "registration_date": "12-01",
       "registration_type": "direct",
       "distances": [
@@ -1080,7 +1080,7 @@
       "website": "https://www.chevronhoustonmarathon.com/",
       "race_date": "01-16",
       "race_date_end": "01-17",
-      "registration_date": "01-11",
+      "registration_date": "01-17",
       "registration_type": "direct",
       "distances": [
         "Marathon",
@@ -1103,7 +1103,7 @@
       "website": "https://www.baa.org/races/boston-marathon/",
       "race_date": "04-19",
       "race_date_end": "04-19",
-      "registration_date": "09-08",
+      "registration_date": "09-14",
       "registration_type": "direct",
       "distances": [
         "Marathon"
@@ -1116,12 +1116,12 @@
       "state_or_country": "Massachusetts",
       "terrain": "road",
       "notes": "The world's oldest annual marathon and one of the sport's most prestigious races. No lottery for this race, you must achieve a qualifying time."
-    }, 
+    },
     {
       "name": "Kodiak Ultra Marathons",
       "category": "ultra",
       "website": "https://kodiak.utmb.world/",
-      "race_date": "10-09",
+      "race_date": "10-07",
       "race_date_end": "10-10",
       "registration_date": null,
       "registration_type": "direct",
@@ -1142,7 +1142,7 @@
       "state_or_country": "California",
       "terrain": "trail",
       "notes": "High-altitude UTMB World Series race, featuring mountain ridges, forests, and lake views. Also serves as a qualifier for both UTMB and Western States."
-    }, 
+    },
     {
       "name": "Grindstone Trail Running Festival",
       "category": "ultra",
@@ -1174,7 +1174,7 @@
       "website": "https://runcim.org/",
       "race_date": "12-06",
       "race_date_end": "12-06",
-      "registration_date": null,
+      "registration_date": "12-10",
       "registration_type": "direct",
       "distances": [
         "Marathon"
@@ -1212,7 +1212,7 @@
       "name": "UTMB Whistler",
       "category": "ultra",
       "website": "https://whistler.utmb.world/",
-      "race_date": "06-26",
+      "race_date": "06-25",
       "race_date_end": "06-27",
       "registration_date": null,
       "registration_type": "direct",
@@ -1253,7 +1253,7 @@
       "state_or_country": "D.C.",
       "terrain": "road",
       "notes": "Large, energetic spring race through Washington, D.C., featuring live music and a course past many of the city's major monuments, with a finish near the Capitol."
-    }, 
+    },
     {
       "name": "Jay Peak Trail Running Festival",
       "category": "ultra",
