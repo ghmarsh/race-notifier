@@ -1058,9 +1058,9 @@
       "name": "7 Sisters Trail Race",
       "category": "other",
       "website": "https://7sisterstrailrace.com/",
-      "race_date": "05-02",
-      "race_date_end": "05-02",
-      "registration_date": "12-20",
+      "race_date": "05-01",
+      "race_date_end": "05-01",
+      "registration_date": "12-10",
       "registration_type": "direct",
       "distances": [
         "12 mile"
@@ -1253,6 +1253,31 @@
       "state_or_country": "D.C.",
       "terrain": "road",
       "notes": "Large, energetic spring race through Washington, D.C., featuring live music and a course past many of the city's major monuments, with a finish near the Capitol."
+    }, 
+    {
+      "name": "Jay Peak Trail Running Festival",
+      "category": "ultra",
+      "website": "https://jaypeaktrailrun.com/",
+      "race_date": "09-04",
+      "race_date_end": "09-05",
+      "registration_date": null,
+      "registration_type": "direct",
+      "distances": [
+        "53K",
+        "22 mile",
+        "11 mile",
+        "5K"
+      ],
+      "elevation_gain_ft": {
+        "53K": 10581,
+        "22 mile": 7054,
+        "11 mile": 3527
+      },
+      "elevation_notes": "Extremely steep climbs and descents, with over 3,500 feet of gain per 11-mile loop.",
+      "city": "Jay Peak",
+      "state_or_country": "Vermont",
+      "terrain": "trail",
+      "notes": "Challenging mountain trail race at Jay Peak Resort in Vermont, featuring rugged terrain and spectacular mountain views. The 53K consists of three demanding 11-mile loops."
     }
   ]
 }
